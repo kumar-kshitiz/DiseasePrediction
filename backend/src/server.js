@@ -4,6 +4,6 @@ dotenv.config();
 
 const app = express();
 
-app.listen(8080,()=>{
+app.listen(process.env.PORT,()=>{
     console.log("8080 is listening");
 });
